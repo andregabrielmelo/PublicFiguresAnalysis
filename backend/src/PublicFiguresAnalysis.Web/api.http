@@ -1,0 +1,6 @@
+@PublicFiguresAnalysis.Web_HostAddress = http://localhost:5020
+
+GET {{PublicFiguresAnalysis.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

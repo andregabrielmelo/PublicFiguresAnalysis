@@ -1,0 +1,12 @@
+\\wsl.localhost\Ubuntu\home\redakas\projects\PublicFiguresAnalysis\backend\src\PublicFiguresAnalysis.ServiceDefaults\bin\Debug\net10.0\PublicFiguresAnalysis.ServiceDefaults.deps.json
+\\wsl.localhost\Ubuntu\home\redakas\projects\PublicFiguresAnalysis\backend\src\PublicFiguresAnalysis.ServiceDefaults\bin\Debug\net10.0\PublicFiguresAnalysis.ServiceDefaults.dll
+\\wsl.localhost\Ubuntu\home\redakas\projects\PublicFiguresAnalysis\backend\src\PublicFiguresAnalysis.ServiceDefaults\bin\Debug\net10.0\PublicFiguresAnalysis.ServiceDefaults.pdb
+\\wsl.localhost\Ubuntu\home\redakas\projects\PublicFiguresAnalysis\backend\src\PublicFiguresAnalysis.ServiceDefaults\obj\Debug\net10.0\PublicFiguresAnalysis.ServiceDefaults.csproj.AssemblyReference.cache
+\\wsl.localhost\Ubuntu\home\redakas\projects\PublicFiguresAnalysis\backend\src\PublicFiguresAnalysis.ServiceDefaults\obj\Debug\net10.0\PublicFiguresAnalysis.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+\\wsl.localhost\Ubuntu\home\redakas\projects\PublicFiguresAnalysis\backend\src\PublicFiguresAnalysis.ServiceDefaults\obj\Debug\net10.0\PublicFiguresAnalysis.ServiceDefaults.AssemblyInfoInputs.cache
+\\wsl.localhost\Ubuntu\home\redakas\projects\PublicFiguresAnalysis\backend\src\PublicFiguresAnalysis.ServiceDefaults\obj\Debug\net10.0\PublicFiguresAnalysis.ServiceDefaults.AssemblyInfo.cs
+\\wsl.localhost\Ubuntu\home\redakas\projects\PublicFiguresAnalysis\backend\src\PublicFiguresAnalysis.ServiceDefaults\obj\Debug\net10.0\PublicFiguresAnalysis.ServiceDefaults.csproj.CoreCompileInputs.cache
+\\wsl.localhost\Ubuntu\home\redakas\projects\PublicFiguresAnalysis\backend\src\PublicFiguresAnalysis.ServiceDefaults\obj\Debug\net10.0\PublicFiguresAnalysis.ServiceDefaults.dll
+\\wsl.localhost\Ubuntu\home\redakas\projects\PublicFiguresAnalysis\backend\src\PublicFiguresAnalysis.ServiceDefaults\obj\Debug\net10.0\refint\PublicFiguresAnalysis.ServiceDefaults.dll
+\\wsl.localhost\Ubuntu\home\redakas\projects\PublicFiguresAnalysis\backend\src\PublicFiguresAnalysis.ServiceDefaults\obj\Debug\net10.0\PublicFiguresAnalysis.ServiceDefaults.pdb
+\\wsl.localhost\Ubuntu\home\redakas\projects\PublicFiguresAnalysis\backend\src\PublicFiguresAnalysis.ServiceDefaults\obj\Debug\net10.0\ref\PublicFiguresAnalysis.ServiceDefaults.dll

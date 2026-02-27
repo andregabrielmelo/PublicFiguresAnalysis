@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path="LICENSE" />
+  </Folder>
+  <Project Path="src/PublicFiguresAnalysis.AppHost/PublicFiguresAnalysis.AppHost.csproj" />
+  <Project Path="src/PublicFiguresAnalysis.Core/PublicFiguresAnalysis.Core.csproj" Id="a2eda8b0-e0a4-42f2-b5b7-7c3f27287c94" />
+  <Project Path="src/PublicFiguresAnalysis.Infrastructure/PublicFiguresAnalysis.Infrastructure.csproj" Id="a79aa43d-c448-4341-ab15-4426a9eb69ba" />
+  <Project Path="src/PublicFiguresAnalysis.ServiceDefaults/PublicFiguresAnalysis.ServiceDefaults.csproj" />
+  <Project Path="src/PublicFiguresAnalysis.UseCases/PublicFiguresAnalysis.UseCases.csproj" Id="960d6c2e-9695-43eb-81db-e18585e5823c" />
+  <Project Path="src/PublicFiguresAnalysis.Web/PublicFiguresAnalysis.Web.csproj" />
+</Solution>
