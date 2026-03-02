@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PublicFiguresAnalysis.ServiceDefaults")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2650380ced455201017e4446c5896d48d988c204")]
 [assembly: System.Reflection.AssemblyProductAttribute("PublicFiguresAnalysis.ServiceDefaults")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PublicFiguresAnalysis.ServiceDefaults")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
